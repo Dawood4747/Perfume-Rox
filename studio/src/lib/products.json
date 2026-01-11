@@ -1,0 +1,112 @@
+{
+  "products": [
+    {
+      "id": "prod-1",
+      "name": "Midnight Bloom",
+      "description": "A mysterious and captivating scent with notes of black orchid and rich amber.",
+      "price": 120.00,
+      "imageId": "product-1",
+      "status": "active",
+      "stock": 15
+    },
+    {
+      "id": "prod-2",
+      "name": "Sun-Kissed Citrus",
+      "description": "A vibrant and refreshing fragrance bursting with lemon, bergamot, and a hint of mint.",
+      "price": 95.00,
+      "imageId": "product-2",
+      "status": "active",
+      "stock": 25
+    },
+    {
+      "id": "prod-3",
+      "name": "Enchanted Forest",
+      "description": "An earthy and grounding aroma of sandalwood, cedar, and a touch of moss.",
+      "price": 110.00,
+      "imageId": "product-3",
+      "status": "inactive",
+      "stock": 0
+    },
+    {
+      "id": "prod-4",
+      "name": "Velvet Rose",
+      "description": "A timeless and romantic bouquet of fresh roses with a hint of vanilla.",
+      "price": 135.00,
+      "imageId": "product-4",
+      "status": "active",
+      "stock": 8
+    },
+    {
+      "id": "prod-5",
+      "name": "Oceanic Breeze",
+      "description": "A fresh and invigorating scent reminiscent of a cool sea breeze on a summer day.",
+      "price": 105.00,
+      "imageId": "product-5",
+      "status": "active",
+      "stock": 30
+    },
+    {
+      "id": "prod-6",
+      "name": "Spiced Amber",
+      "description": "A warm and inviting fragrance with notes of amber, cinnamon, and a touch of clove.",
+      "price": 125.00,
+      "imageId": "product-6",
+      "status": "active",
+      "stock": 12
+    },
+    {
+      "id": "prod-7",
+      "name": "Lavender Dreams",
+      "description": "A calming and soothing aroma of fresh lavender fields, perfect for relaxation.",
+      "price": 90.00,
+      "imageId": "product-7",
+      "status": "active",
+      "stock": 18
+    },
+    {
+      "id": "prod-8",
+      "name": "Crimson Oud",
+      "description": "A rich and exotic blend of rare oud wood, saffron, and a hint of raspberry.",
+      "price": 180.00,
+      "imageId": "product-8",
+      "status": "active",
+      "stock": 5
+    },
+    {
+      "id": "prod-9",
+      "name": "Golden Vanilla",
+      "description": "A sweet and creamy fragrance with notes of bourbon vanilla, caramel, and musk.",
+      "price": 115.00,
+      "imageId": "product-9",
+      "status": "active",
+      "stock": 22
+    },
+    {
+      "id": "prod-10",
+      "name": "Emerald Jasmine",
+      "description": "A delicate and floral scent of night-blooming jasmine and fresh green leaves.",
+      "price": 130.00,
+      "imageId": "product-10",
+      "status": "active",
+      "stock": 14
+    },
+    {
+      "id": "prod-11",
+      "name": "Smoky Leather",
+      "description": "A bold and masculine aroma of aged leather, tobacco, and a hint of smoke.",
+      "price": 140.00,
+      "imageId": "product-11",
+      "status": "inactive",
+      "stock": 0
+    },
+    {
+      "id": "prod-12",
+      "name": "Aqua Marine",
+      "description": "A crisp and clean fragrance that captures the essence of fresh ocean water.",
+      "price": 100.00,
+      "imageId": "product-12",
+      "status": "active",
+      "stock": 40
+    }
+  ]
+}

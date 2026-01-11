@@ -1,0 +1,124 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Luxurious perfume bottles with flowing silk ribbons in vibrant colors.",
+      "imageUrl": "https://images.unsplash.com/photo-1571206508927-2ef3026ada5d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJmdW1lJTIwYm90dGxlcyUyMHNpbGt8ZW58MHx8fHwxNzU4NjI2MjM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "perfume bottles silk"
+    },
+    {
+      "id": "about-us",
+      "description": "A perfumer at work.",
+      "imageUrl": "https://images.unsplash.com/photo-1733660227168-444e3c751a1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwZXJmdW1lciUyMHdvcmt8ZW58MHx8fHwxNzU4NjI2MjM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "perfumer work"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "Avatar for first testimonial.",
+      "imageUrl": "https://images.unsplash.com/photo-1593351799227-75df2026356b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc1ODU1NDA2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "Avatar for second testimonial.",
+      "imageUrl": "https://images.unsplash.com/photo-1522556189639-b150ed9c4330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg1ODI4MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "Avatar for third testimonial.",
+      "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg1ODUxMDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "service-1",
+      "description": "Signature Collections",
+      "imageUrl": "https://images.unsplash.com/photo-1659450013573-b2d6b39f916a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJmdW1lJTIwY29sbGVjdGlvbnxlbnwwfHx8fDE3NTg2MjYyMzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "perfume collection"
+    },
+    {
+      "id": "service-2",
+      "description": "Bespoke Creations",
+      "imageUrl": "https://images.unsplash.com/photo-1680484155524-1dd89cc4ac09?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjdXN0b20lMjBwZXJmdW1lfGVufDB8fHx8MTc1ODYyNjIzOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "custom perfume"
+    },
+    {
+      "id": "service-3",
+      "description": "Limited Editions",
+      "imageUrl": "https://images.unsplash.com/photo-1610540502378-c97e1e391e48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxleGNsdXNpdmUlMjBwZXJmdW1lfGVufDB8fHx8MTc1ODYyNjIzOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "exclusive perfume"
+    },
+    {
+      "id": "product-1",
+      "description": "Midnight Bloom Product Image",
+      "imageUrl": "https://images.unsplash.com/photo-1545239351-1141bd82e8a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsdXh1cnklMjBwZXJmdW1lJTIwYm90dGxlfGVufDB8fHx8MTc1ODYzNzE2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury perfume bottle"
+    },
+    {
+      "id": "product-2",
+      "description": "Sun-Kissed Citrus Product Image",
+      "imageUrl": "https://images.unsplash.com/photo-1594913366377-58cde30eb943?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjaXRydXMlMjBwZXJmdW1lJTIwYm90dGxlfGVufDB8fHx8MTc1ODYyNjIzOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "citrus perfume bottle"
+    },
+    {
+      "id": "product-3",
+      "description": "Enchanted Forest Product Image",
+      "imageUrl": "https://images.unsplash.com/photo-1608571424634-58ae03e6edcf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d29vZHklMjBwZXJmdW1lJTIwYm90dGxlfGVufDB8fHx8MTc1ODYyNjIzOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woody perfume bottle"
+    },
+    {
+      "id": "product-4",
+      "description": "Velvet Rose Product Image",
+      "imageUrl": "https://images.unsplash.com/photo-1724406997481-de7014f3583e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cm9zZSUyMHBlcmZ1bWUlMjBib3R0bGV8ZW58MHx8fHwxNzU4NjI2MjM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rose perfume bottle"
+    },
+    {
+      "id": "product-5",
+      "description": "Oceanic Breeze Product Image",
+      "imageUrl": "https://images.unsplash.com/photo-1752042143353-e6dcc822a023?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8b2NlYW4lMjBwZXJmdW1lfGVufDB8fHx8MTc1ODYzMDAwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ocean perfume"
+    },
+    {
+      "id": "product-6",
+      "description": "Spiced Amber Product Image",
+      "imageUrl": "https://images.unsplash.com/photo-1695048401407-60d200762afd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhbWJlciUyMHBlcmZ1bWV8ZW58MHx8fHwxNzU4NjA0MDM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "amber perfume"
+    },
+    {
+      "id": "product-7",
+      "description": "Lavender Dreams Product Image",
+      "imageUrl": "https://images.unsplash.com/photo-1600493032840-dad658cb90e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsYXZlbmRlciUyMHBlcmZ1bWV8ZW58MHx8fHwxNzU4NjMwMDA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lavender perfume"
+    },
+    {
+      "id": "product-8",
+      "description": "Crimson Oud Product Image",
+      "imageUrl": "https://images.unsplash.com/photo-1642698215110-87817f1fbe0e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxvdWQlMjBwZXJmdW1lfGVufDB8fHx8MTc1ODYzMDAwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "oud perfume"
+    },
+    {
+      "id": "product-9",
+      "description": "Golden Vanilla Product Image",
+      "imageUrl": "https://images.unsplash.com/photo-1649897656936-5bd54f3e77e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx2YW5pbGxhJTIwcGVyZnVtZXxlbnwwfHx8fDE3NTg2MzAwMDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vanilla perfume"
+    },
+    {
+      "id": "product-10",
+      "description": "Emerald Jasmine Product Image",
+      "imageUrl": "https://images.unsplash.com/photo-1630573133526-8d090e0269af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxqYXNtaW5lJTIwcGVyZnVtZXxlbnwwfHx8fDE3NTg2MzAwMDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jasmine perfume"
+    },
+    {
+      "id": "product-11",
+      "description": "Smoky Leather Product Image",
+      "imageUrl": "https://images.unsplash.com/photo-1597142106517-45ce3646f56a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsZWF0aGVyJTIwcGVyZnVtZXxlbnwwfHx8fDE3NTg2MzAwMDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather perfume"
+    },
+    {
+      "id": "product-12",
+      "description": "Aqua Marine Product Image",
+      "imageUrl": "https://images.unsplash.com/photo-1632495112970-30ce8340c2be?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhcXVhJTIwcGVyZnVtZXxlbnwwfHx8fDE3NTg2MzAwMDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "aqua perfume"
+    }
+  ]
+}
